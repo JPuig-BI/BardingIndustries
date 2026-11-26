@@ -34,8 +34,8 @@
   --crimson-dark:  #8f1119;
 
   /* --- element accent palette (Technology page materials system) ---
-     A six-color legend for the elements Barding recovers (Sc, Y, Pr, Nd,
-     Tb, Dy — per the current pitch deck), kept separate from the
+     A seven-color legend for the elements Barding recovers (Sc, Y, Pr, Nd,
+     Sm, Tb, Dy — per the current pitch deck), kept separate from the
      crimson/plum brand tokens (crimson does the site's general accent
      work; plum is spent once per page) so this reads as its own
      categorical system. Hues spread across a warm-to-cool arc, each at
@@ -49,6 +49,7 @@
   --el-sc:      #a4703d; --el-sc-text: #b68553; /* Scandium — amber/bronze */
   --el-pr:      #6c8943; --el-pr-text: #819f56; /* Praseodymium — olive */
   --el-nd:      #418b5a; --el-nd-text: #54a16d; /* Neodymium — green */
+  --el-sm:      #864b8b; --el-sm-text: #a367ad; /* Samarium — plum/wine; tightest hue in the set (~33° from Terbium, ~23° from --plum-bright) since the warm-to-cool arc was already near its 40° floor — revisit if it reads too close to Terbium or the plum accent at badge size */
   --el-dy:      #3d8f8c; --el-dy-text: #4fa5a3; /* Dysprosium — teal */
   --el-y:       #5979b1; --el-y-text:  #7990b9; /* Yttrium — blue */
   --el-tb:      #856bb3; --el-tb-text: #9c89bd; /* Terbium — violet */
@@ -561,6 +562,8 @@ p.body{ font-size:1rem; line-height:1.7; color: var(--ink-muted); max-width:58ch
 .el-badge.is-pr .s{ color:var(--el-pr-text); }
 .el-badge.is-nd{ border-color:var(--el-nd); }
 .el-badge.is-nd .s{ color:var(--el-nd-text); }
+.el-badge.is-sm{ border-color:var(--el-sm); }
+.el-badge.is-sm .s{ color:var(--el-sm-text); }
 .el-badge.is-tb{ border-color:var(--el-tb); }
 .el-badge.is-tb .s{ color:var(--el-tb-text); }
 .el-badge.is-dy{ border-color:var(--el-dy); }
@@ -606,16 +609,16 @@ p.body{ font-size:1rem; line-height:1.7; color: var(--ink-muted); max-width:58ch
    --ink-text, at a few different alphas so the rock reads as an uneven
    material rather than one flat tone -- with --crimson-bright as the only
    accent, matching the brand's "red does the accent work" rule rather than
-   the six-color --el-* element palette (that palette stays reserved for
-   the "Six Elements" badge row below, so these marks don't visually
+   the seven-color --el-* element palette (that palette stays reserved for
+   the "Seven Elements" badge row below, so these marks don't visually
    compete with it). Each mark uses a small chevron (--ink-muted, grey) as
    the before/after divider, and the crimson hexes vary in fill style --
    solid, outline, and diagonal-hatch -- to distinguish individual
-   elements from one another without needing more hues. Extraction: an
-   irregular rock cluster (9 hexes, deliberately not a neat symmetric
+   elements from one another without needing more hues. Biobeneficiation:
+   an irregular rock cluster (9 hexes, deliberately not a neat symmetric
    flower) with three target elements (one per fill style) marked in red,
    then those same three hexes free-floating on the other side of the
-   chevron. Separation: loose mixed hexes already differentiated by fill
+   chevron. Bioseparation: loose mixed hexes already differentiated by fill
    style, then bound into groups of varying size (a triplet, a pair, a
    four-hex group) grouped by that same style -- deliberately uneven so it
    doesn't read as mechanical. Both marks are drawn with generous internal
