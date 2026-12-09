@@ -821,8 +821,16 @@ p.body{ font-size:1rem; line-height:1.7; color: var(--ink-muted); max-width:58ch
    small brand mark next to the label, not an oversized graphic. */
 .team-linkedin{ display:inline-flex; align-items:center; gap:6px; margin-top:auto; padding-top:16px; font-family:var(--font-mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); }
 
-/* ------------------------------ beyond earth seam ------------------------------ */
-#space{ border-top:1px solid var(--paper-line); }
+/* ------------------------------ beyond earth photo (2026-12-09) ------------------------------ */
+/* Reuses the same page-hero-photo/scrim treatment as the Technology/Company
+   hero photos, applied to a mid-page content section instead of a full
+   hero -- the section has no explicit height, so the absolutely positioned
+   photo/scrim simply stretch to match whatever height the in-flow content
+   (.container) establishes. Image is the same cropped Earthrise photo used
+   for the old pre-merge Space hero (assets/img/earthrise-hero.webp). */
+.space-photo{ background:#020305; }
+.space-photo .page-hero-photo{ object-position:62% 38%; }
+.space-photo .page-hero-credit{ color:rgba(244,240,235,.55); }
 
 /* ------------------------------ faq / glossary ------------------------------ */
 .faq-list{ max-width:860px; margin-top:8px; }
