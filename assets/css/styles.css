@@ -796,7 +796,7 @@ p.body{ font-size:1rem; line-height:1.7; color: var(--ink-muted); max-width:58ch
    4-column grid always strands the last card alone on its own row; 5
    columns keeps everyone in a single, even row instead. */
 .team-grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:36px 20px; margin-top:20px; }
-.team-card{ background:var(--ink); }
+.team-card{ background:var(--ink); display:flex; flex-direction:column; }
 /* portrait (taller than wide), same family of shape as the old 4/5 crop —
    but capped to a fixed max-width instead of stretching to fill the grid
    column, which is what was actually making the photo feel oversized next
@@ -819,7 +819,28 @@ p.body{ font-size:1rem; line-height:1.7; color: var(--ink-muted); max-width:58ch
    in the same muted color as the text, brightening on hover with it — kept
    small (about the height of the text's cap-height) so it reads as a
    small brand mark next to the label, not an oversized graphic. */
-.team-linkedin{ display:inline-flex; align-items:center; gap:6px; margin-top:16px; font-family:var(--font-mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); }
+.team-linkedin{ display:inline-flex; align-items:center; gap:6px; margin-top:auto; padding-top:16px; font-family:var(--font-mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); }
+
+/* ------------------------------ faq / glossary ------------------------------ */
+.faq-list{ max-width:860px; margin-top:8px; }
+.faq-item{ border-bottom:1px solid var(--ink-line); padding:22px 0; }
+.on-paper .faq-item{ border-color:var(--paper-line); }
+.faq-item summary{
+  cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:20px;
+  font-family:var(--font-display); font-weight:600; font-size:1.05rem; color:var(--ink-text);
+}
+.on-paper .faq-item summary{ color:var(--paper-text); }
+.faq-item summary::-webkit-details-marker{ display:none; }
+.faq-item summary .faq-icon{ flex-shrink:0; width:20px; height:20px; position:relative; }
+.faq-item summary .faq-icon::before, .faq-item summary .faq-icon::after{
+  content:''; position:absolute; background:var(--crimson-bright); top:50%; left:50%; transform:translate(-50%,-50%);
+}
+.faq-item summary .faq-icon::before{ width:14px; height:2px; }
+.faq-item summary .faq-icon::after{ width:2px; height:14px; transition:transform .2s var(--ease); }
+.faq-item[open] summary .faq-icon::after{ transform:translate(-50%,-50%) scaleY(0); }
+.faq-answer{ margin-top:14px; font-size:14.5px; line-height:1.65; color:var(--ink-muted); max-width:68ch; }
+.on-paper .faq-answer{ color:var(--paper-muted); }
+
 .team-linkedin:hover{ color:var(--ink-text); }
 .linkedin-icon{ width:11px; aspect-ratio:448/512; flex-shrink:0; }
 @media (max-width:1100px){ .team-grid{ grid-template-columns:repeat(3,1fr); } }
