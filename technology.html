@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WVW2N48C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#1b1718" />
@@ -13,11 +19,11 @@
 <meta property="og:url" content="https://bardingindustries.com/technology.html" />
 <meta property="og:title" content="Technology | Barding Industries" />
 <meta property="og:description" content="Barding Industries recovers seven high-purity rare earth oxides from ore and e-waste via two proprietary processes: Biobeneficiation and Bioseparation." />
-<meta property="og:image" content="https://bardingindustries.com/assets/img/og-image.png" />
+<meta property="og:image" content="https://bardingindustries.com/assets/img/og-technology.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Technology | Barding Industries" />
 <meta name="twitter:description" content="Barding Industries recovers seven high-purity rare earth oxides from ore and e-waste via two proprietary processes: Biobeneficiation and Bioseparation." />
-<meta name="twitter:image" content="https://bardingindustries.com/assets/img/og-image.png" />
+<meta name="twitter:image" content="https://bardingindustries.com/assets/img/og-technology.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" />
@@ -32,7 +38,7 @@
       "name": "What is Biobeneficiation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first of Barding's two proprietary steps. Engineered metallophores selectively bind and remove contaminant metals — iron, aluminum, copper — from mixed feedstock, under ambient conditions rather than high heat or harsh chemicals."
+        "text": "The first of Barding's two proprietary steps. Engineered metallophores selectively bind and remove contaminant metals, including iron, aluminum, and copper, from mixed feedstock, under ambient conditions rather than high heat or harsh chemicals."
       }
     },
     {
@@ -72,14 +78,25 @@
       "name": "What are secondary feedstocks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ore and mine tailings aren't the only input. Barding's process also runs on secondary feedstocks like electronic waste, magnet swarf, and radioactive ores — material existing recovery methods consider too low-grade or too complex to be worth processing."
+        "text": "Ore and mine tailings aren't the only input. Barding's process also runs on secondary feedstocks like electronic waste, magnet swarf, and radioactive ores: material existing recovery methods consider too low-grade or too complex to be worth processing."
       }
     }
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bardingindustries.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Technology", "item": "https://bardingindustries.com/technology.html" }
+  ]
+}
+</script>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVW2N48C" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -125,7 +142,7 @@
   </section>
 
   <!-- ============ THE PLATFORM ============ -->
-  <section class="on-ink section-pad">
+  <section class="on-ink section-pad" id="how-it-works">
     <div class="container">
       <div class="section-head reveal">
         <p class="eyebrow">How It Works</p>
@@ -227,6 +244,133 @@
     </div>
   </section>
 
+  <!-- ============ V2 MOCKUP: FULL PERIODIC TABLE ============ -->
+  <!-- For internal team review only. Remove this whole section (and its matching assets/css/styles.css "V2 MOCKUP" block) if not adopted. -->
+  <section class="on-ink section-pad v2-section">
+    <div class="container">
+      <span class="v2-tag">V2 Mockup, not shipped</span>
+      <h2 class="h2-tight">New: the full periodic table, not just the seven-badge row.</h2>
+      <p class="v2-note">Collapsed by default so it costs nothing on first scroll. Shows where the seven target elements sit, plus three more metals (iron, aluminum, copper) the process recovers as a byproduct rather than a target.</p>
+
+      <details class="v2-pt-disclosure" id="v2-pt-disclosure">
+        <summary class="v2-pt-summary">
+          <span>
+            <span class="v2-pt-summary-text">See all seven on the periodic table</span>
+            <div class="v2-pt-summary-sub">Plus three more metals the process recovers as a byproduct</div>
+          </span>
+          <span class="v2-pt-chevron">&rarr;</span>
+        </summary>
+        <div class="v2-pt-body">
+          <div class="v2-pt-legend">
+            <span><span class="v2-pt-swatch" style="background:var(--el-nd-text);"></span>Barding's seven target rare earths</span>
+            <span><span class="v2-pt-swatch" style="background:var(--el-byp);border:1px solid var(--el-byp-text);"></span>Recovered as a byproduct, not a target</span>
+            <span><span class="v2-pt-swatch" style="background:var(--ink-surface);border:1px solid var(--ink-line-2);"></span>Everything else</span>
+          </div>
+          <div class="v2-pt-scroll">
+            <div class="v2-pt-table" id="v2-pt-table"></div>
+          </div>
+          <div class="v2-pt-detail" id="v2-pt-detail"></div>
+          <p class="v2-pt-source">Chip/camera pairings and byproduct framing per Barding's investor deck (Dec. 2026), slides 2 and 5-6 / Annex 3. Other application facts researched independently, sources on request.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var PT_DATA = [
+      {z:1,s:"H",n:"Hydrogen",r:1,c:1},{z:2,s:"He",n:"Helium",r:1,c:18},
+      {z:3,s:"Li",n:"Lithium",r:2,c:1},{z:4,s:"Be",n:"Beryllium",r:2,c:2},
+      {z:5,s:"B",n:"Boron",r:2,c:13},{z:6,s:"C",n:"Carbon",r:2,c:14},{z:7,s:"N",n:"Nitrogen",r:2,c:15},{z:8,s:"O",n:"Oxygen",r:2,c:16},{z:9,s:"F",n:"Fluorine",r:2,c:17},{z:10,s:"Ne",n:"Neon",r:2,c:18},
+      {z:11,s:"Na",n:"Sodium",r:3,c:1},{z:12,s:"Mg",n:"Magnesium",r:3,c:2},
+      {z:13,s:"Al",n:"Aluminum",r:3,c:13},{z:14,s:"Si",n:"Silicon",r:3,c:14},{z:15,s:"P",n:"Phosphorus",r:3,c:15},{z:16,s:"S",n:"Sulfur",r:3,c:16},{z:17,s:"Cl",n:"Chlorine",r:3,c:17},{z:18,s:"Ar",n:"Argon",r:3,c:18},
+      {z:19,s:"K",n:"Potassium",r:4,c:1},{z:20,s:"Ca",n:"Calcium",r:4,c:2},{z:21,s:"Sc",n:"Scandium",r:4,c:3},{z:22,s:"Ti",n:"Titanium",r:4,c:4},{z:23,s:"V",n:"Vanadium",r:4,c:5},{z:24,s:"Cr",n:"Chromium",r:4,c:6},{z:25,s:"Mn",n:"Manganese",r:4,c:7},{z:26,s:"Fe",n:"Iron",r:4,c:8},{z:27,s:"Co",n:"Cobalt",r:4,c:9},{z:28,s:"Ni",n:"Nickel",r:4,c:10},{z:29,s:"Cu",n:"Copper",r:4,c:11},{z:30,s:"Zn",n:"Zinc",r:4,c:12},{z:31,s:"Ga",n:"Gallium",r:4,c:13},{z:32,s:"Ge",n:"Germanium",r:4,c:14},{z:33,s:"As",n:"Arsenic",r:4,c:15},{z:34,s:"Se",n:"Selenium",r:4,c:16},{z:35,s:"Br",n:"Bromine",r:4,c:17},{z:36,s:"Kr",n:"Krypton",r:4,c:18},
+      {z:37,s:"Rb",n:"Rubidium",r:5,c:1},{z:38,s:"Sr",n:"Strontium",r:5,c:2},{z:39,s:"Y",n:"Yttrium",r:5,c:3},{z:40,s:"Zr",n:"Zirconium",r:5,c:4},{z:41,s:"Nb",n:"Niobium",r:5,c:5},{z:42,s:"Mo",n:"Molybdenum",r:5,c:6},{z:43,s:"Tc",n:"Technetium",r:5,c:7},{z:44,s:"Ru",n:"Ruthenium",r:5,c:8},{z:45,s:"Rh",n:"Rhodium",r:5,c:9},{z:46,s:"Pd",n:"Palladium",r:5,c:10},{z:47,s:"Ag",n:"Silver",r:5,c:11},{z:48,s:"Cd",n:"Cadmium",r:5,c:12},{z:49,s:"In",n:"Indium",r:5,c:13},{z:50,s:"Sn",n:"Tin",r:5,c:14},{z:51,s:"Sb",n:"Antimony",r:5,c:15},{z:52,s:"Te",n:"Tellurium",r:5,c:16},{z:53,s:"I",n:"Iodine",r:5,c:17},{z:54,s:"Xe",n:"Xenon",r:5,c:18},
+      {z:55,s:"Cs",n:"Cesium",r:6,c:1},{z:56,s:"Ba",n:"Barium",r:6,c:2},{z:57,s:"La",n:"Lanthanum",r:9,c:3},{z:58,s:"Ce",n:"Cerium",r:9,c:4},{z:59,s:"Pr",n:"Praseodymium",r:9,c:5},{z:60,s:"Nd",n:"Neodymium",r:9,c:6},{z:61,s:"Pm",n:"Promethium",r:9,c:7},{z:62,s:"Sm",n:"Samarium",r:9,c:8},{z:63,s:"Eu",n:"Europium",r:9,c:9},{z:64,s:"Gd",n:"Gadolinium",r:9,c:10},{z:65,s:"Tb",n:"Terbium",r:9,c:11},{z:66,s:"Dy",n:"Dysprosium",r:9,c:12},{z:67,s:"Ho",n:"Holmium",r:9,c:13},{z:68,s:"Er",n:"Erbium",r:9,c:14},{z:69,s:"Tm",n:"Thulium",r:9,c:15},{z:70,s:"Yb",n:"Ytterbium",r:9,c:16},{z:71,s:"Lu",n:"Lutetium",r:9,c:17},
+      {z:72,s:"Hf",n:"Hafnium",r:6,c:4},{z:73,s:"Ta",n:"Tantalum",r:6,c:5},{z:74,s:"W",n:"Tungsten",r:6,c:6},{z:75,s:"Re",n:"Rhenium",r:6,c:7},{z:76,s:"Os",n:"Osmium",r:6,c:8},{z:77,s:"Ir",n:"Iridium",r:6,c:9},{z:78,s:"Pt",n:"Platinum",r:6,c:10},{z:79,s:"Au",n:"Gold",r:6,c:11},{z:80,s:"Hg",n:"Mercury",r:6,c:12},{z:81,s:"Tl",n:"Thallium",r:6,c:13},{z:82,s:"Pb",n:"Lead",r:6,c:14},{z:83,s:"Bi",n:"Bismuth",r:6,c:15},{z:84,s:"Po",n:"Polonium",r:6,c:16},{z:85,s:"At",n:"Astatine",r:6,c:17},{z:86,s:"Rn",n:"Radon",r:6,c:18},
+      {z:87,s:"Fr",n:"Francium",r:7,c:1},{z:88,s:"Ra",n:"Radium",r:7,c:2},{z:89,s:"Ac",n:"Actinium",r:10,c:3},{z:90,s:"Th",n:"Thorium",r:10,c:4},{z:91,s:"Pa",n:"Protactinium",r:10,c:5},{z:92,s:"U",n:"Uranium",r:10,c:6},{z:93,s:"Np",n:"Neptunium",r:10,c:7},{z:94,s:"Pu",n:"Plutonium",r:10,c:8},{z:95,s:"Am",n:"Americium",r:10,c:9},{z:96,s:"Cm",n:"Curium",r:10,c:10},{z:97,s:"Bk",n:"Berkelium",r:10,c:11},{z:98,s:"Cf",n:"Californium",r:10,c:12},{z:99,s:"Es",n:"Einsteinium",r:10,c:13},{z:100,s:"Fm",n:"Fermium",r:10,c:14},{z:101,s:"Md",n:"Mendelevium",r:10,c:15},{z:102,s:"No",n:"Nobelium",r:10,c:16},{z:103,s:"Lr",n:"Lawrencium",r:10,c:17},
+      {z:104,s:"Rf",n:"Rutherfordium",r:7,c:4},{z:105,s:"Db",n:"Dubnium",r:7,c:5},{z:106,s:"Sg",n:"Seaborgium",r:7,c:6},{z:107,s:"Bh",n:"Bohrium",r:7,c:7},{z:108,s:"Hs",n:"Hassium",r:7,c:8},{z:109,s:"Mt",n:"Meitnerium",r:7,c:9},{z:110,s:"Ds",n:"Darmstadtium",r:7,c:10},{z:111,s:"Rg",n:"Roentgenium",r:7,c:11},{z:112,s:"Cn",n:"Copernicium",r:7,c:12},{z:113,s:"Nh",n:"Nihonium",r:7,c:13},{z:114,s:"Fl",n:"Flerovium",r:7,c:14},{z:115,s:"Mc",n:"Moscovium",r:7,c:15},{z:116,s:"Lv",n:"Livermorium",r:7,c:16},{z:117,s:"Ts",n:"Tennessine",r:7,c:17},{z:118,s:"Og",n:"Oganesson",r:7,c:18}
+    ];
+    var TARGETS = {
+      Sc:{cls:"is-sc",textVar:"el-sc-text",use:"Alloyed into aluminum at just 1-2% to boost strength and corrosion resistance in aerospace parts, and used as the active oxide in solid-oxide fuel cells that power data centers and hospitals. Also shows up in smartphone antenna components."},
+      Y:{cls:"is-y",textVar:"el-y-text",use:"Yttrium oxide phosphors give LEDs, TVs, and monitors their color and warm-white light. Paired with terbium in the electronics of everyday consumer devices."},
+      Pr:{cls:"is-pr",textVar:"el-pr-text",use:"Alloyed into NdFeB magnets for extra strength, and used to tint specialty glass and ceramics."},
+      Nd:{cls:"is-nd",textVar:"el-nd-text",use:"The core of NdFeB magnets, the strongest commercial magnet type: about 1-2 kg per EV motor and up to 2 tonnes per wind turbine. Paired with dysprosium in smartphone cameras, and with terbium and dysprosium in processors and AI chips."},
+      Sm:{cls:"is-sm",textVar:"el-sm-text",use:"Samarium-cobalt magnets hold their strength up to 300-350 degrees Celsius, far past where standard magnets lose their pull, used in military, aerospace, and other high-heat motor and sensor applications."},
+      Tb:{cls:"is-tb",textVar:"el-tb-text",use:"A scarce \"heavy\" rare earth, added in small amounts to NdFeB magnets so they keep their strength in high-heat motors. Paired with yttrium in everyday electronics, and with neodymium and dysprosium in processors and chips."},
+      Dy:{cls:"is-dy",textVar:"el-dy-text",use:"The other scarce heavy rare earth, blended into magnets for EV motors and wind turbines so they hold their strength under heat and heavy load. Paired with neodymium in cameras and processors."}
+    };
+    var BYPRODUCTS = {
+      Fe:{use:"Removed from the feedstock as a contaminant during Biobeneficiation, and recovered as a secondary metal stream rather than discarded as waste."},
+      Al:{use:"Same secondary-recovery path as iron: pulled out during contaminant removal and sold rather than lost to tailings."},
+      Cu:{use:"The third contaminant metal Barding's process separates out and recovers, alongside iron and aluminum."}
+    };
+    var table = document.getElementById("v2-pt-table");
+    var detail = document.getElementById("v2-pt-detail");
+    if(!table || !detail) return;
+    function roleFor(sym){ if(TARGETS[sym]) return "target"; if(BYPRODUCTS[sym]) return "byproduct"; return "other"; }
+    function showDetail(el){
+      var role = roleFor(el.s);
+      var data = role==="target" ? TARGETS[el.s] : role==="byproduct" ? BYPRODUCTS[el.s] : null;
+      if(!data) return;
+      var color = role==="target" ? ("var(--"+data.textVar+")") : "var(--el-byp-text)";
+      var roleLabel = role==="target" ? "Target rare earth" : "Recovered byproduct";
+      detail.innerHTML = '<span class="big-s" style="color:'+color+'">'+el.s+'</span><div><h3>'+el.n+' <span class="role">'+roleLabel+'</span></h3><p>'+data.use+'</p></div>';
+    }
+    var defaultShown = false;
+    PT_DATA.forEach(function(el){
+      var role = roleFor(el.s);
+      var cell = document.createElement("div");
+      cell.className = "v2-pt-cell" + (role==="target" ? " is-target "+TARGETS[el.s].cls : role==="byproduct" ? " is-byproduct" : "");
+      cell.style.gridRow = el.r; cell.style.gridColumn = el.c;
+      cell.innerHTML = '<span class="z">'+el.z+'</span><span class="sym">'+el.s+'</span>';
+      if(role!=="other"){
+        cell.addEventListener("click", function(){
+          document.querySelectorAll(".v2-pt-cell.is-active").forEach(function(c){c.classList.remove("is-active");});
+          cell.classList.add("is-active");
+          showDetail(el);
+        });
+        if(!defaultShown && el.s==="Nd"){ cell.classList.add("is-active"); showDetail(el); defaultShown = true; }
+      }
+      table.appendChild(cell);
+    });
+  })();
+  </script>
+
+  <!-- ============ V2 MOCKUP: BUSINESS MODEL IMPLEMENTATION ============ -->
+  <!-- For internal team review only, adapted from the deck's "Implementing the Barding Model" slide. Remove this whole section (and its matching assets/css/styles.css "V2 MOCKUP" block) if not adopted. -->
+  <section class="on-paper section-pad v2-section">
+    <div class="container">
+      <span class="v2-tag">V2 Mockup, not shipped</span>
+      <h2 class="h2-tight">New: three ways in, one output.</h2>
+      <p class="v2-note">Adapted from the deck's "Implementing the Barding Model" slide: how Barding slots into existing mines, new mine partnerships, and e-waste streams. Left out the deck's "government subsidies" callout and "sold for profit" framing since those read as more investor-deck than public-site; easy to add back in.</p>
+
+      <div class="v2-bm-grid">
+        <div class="v2-bm-card">
+          <p class="v2-bm-eyebrow">Existing mines</p>
+          <p class="v2-bm-input">Ore and tailings already run through conventional solvent extraction, with rare earth content too low for that process to recover.</p>
+          <div class="v2-bm-arrow">&darr;</div>
+          <p class="v2-bm-role">Barding extracts the light rare earths left behind. The mine's own process runs untouched.</p>
+        </div>
+        <div class="v2-bm-card">
+          <p class="v2-bm-eyebrow">New mine partnerships</p>
+          <p class="v2-bm-input">Heavy rare earth ore, too low-grade for conventional solvent extraction to run economically at all.</p>
+          <div class="v2-bm-arrow">&darr;</div>
+          <p class="v2-bm-role">Barding plugs into an existing solvent-extraction line, or runs the recovery step itself.</p>
+        </div>
+        <div class="v2-bm-card">
+          <p class="v2-bm-eyebrow">Electronic waste</p>
+          <p class="v2-bm-input">Consumer electronics and magnet swarf carrying trace rare earths that solvent extraction can't touch at any grade.</p>
+          <div class="v2-bm-arrow">&darr;</div>
+          <p class="v2-bm-role">Routed to Barding's own refinery.</p>
+        </div>
+      </div>
+      <div class="v2-bm-output">
+        <span class="v2-bm-output-label">One output</span>
+        <p>Pure rare earth oxides, light, heavy, and e-waste sourced alike, for every magnet manufacturer and metallizer in the West.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ FAQ / GLOSSARY ============ -->
   <section class="on-paper section-pad">
     <div class="container">
@@ -239,7 +383,7 @@
       <div class="faq-list reveal reveal-d1">
         <details class="faq-item">
           <summary>What is Biobeneficiation?<span class="faq-icon" aria-hidden="true"></span></summary>
-          <p class="faq-answer">The first of Barding&rsquo;s two proprietary steps. Engineered metallophores selectively bind and remove contaminant metals &mdash; iron, aluminum, copper &mdash; from mixed feedstock, under ambient conditions rather than high heat or harsh chemicals.</p>
+          <p class="faq-answer">The first of Barding&rsquo;s two proprietary steps. Engineered metallophores selectively bind and remove contaminant metals, including iron, aluminum, and copper, from mixed feedstock, under ambient conditions rather than high heat or harsh chemicals.</p>
         </details>
         <details class="faq-item">
           <summary>What is Bioseparation?<span class="faq-icon" aria-hidden="true"></span></summary>
@@ -259,7 +403,16 @@
         </details>
         <details class="faq-item">
           <summary>What are secondary feedstocks?<span class="faq-icon" aria-hidden="true"></span></summary>
-          <p class="faq-answer">Ore and mine tailings aren&rsquo;t the only input. Barding&rsquo;s process also runs on secondary feedstocks like electronic waste, magnet swarf, and radioactive ores &mdash; material existing recovery methods consider too low-grade or too complex to be worth processing.</p>
+          <p class="faq-answer">Ore and mine tailings aren&rsquo;t the only input. Barding&rsquo;s process also runs on secondary feedstocks like electronic waste, magnet swarf, and radioactive ores: material existing recovery methods consider too low-grade or too complex to be worth processing.</p>
+        </details>
+        <!-- V2 MOCKUP: two new entries below, drafted against the investor deck, not yet reviewed. -->
+        <details class="faq-item">
+          <summary>How is this different from traditional mining?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p class="faq-answer">Barding doesn&rsquo;t replace mining. It recovers the rare earths traditional processing throws away. At sites like Mountain Pass, roughly half of all rare earth content is lost entirely as waste during conventional beneficiation, and ore below about 2.5% rare earth content is typically too low-grade for solvent extraction to touch. Barding&rsquo;s platform is grade-agnostic, so it works on exactly that rejected material, plus feedstocks like e-waste that conventional processing never considers.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What&rsquo;s the path to commercial scale?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <p class="faq-answer">Barding is moving from lab-validated recovery today toward pilot-scale validation at increasing purity and throughput, then a first commercial e-waste refinery, and on to sustained production at scale. Each phase is tied to specific purity, yield, and scale-up targets.</p>
         </details>
       </div>
     </div>
@@ -402,7 +555,7 @@
 <!-- ============ COOKIE NOTICE ============ -->
 <div class="cookie-bar" id="cookie-bar" role="region" aria-label="Cookie notice" inert>
   <div class="container cookie-bar-inner">
-    <p>This site may set cookies, including through third-party services. <a href="privacy.html#s7">Learn more</a>.</p>
+    <p>This site may set cookies, including through third-party services. <a href="privacy.html#s7">Learn more about cookies</a>.</p>
     <button class="btn btn-primary" id="cookie-accept" type="button">Accept</button>
   </div>
 </div>

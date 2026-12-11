@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WVW2N48C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#1b1718" />
@@ -37,6 +43,7 @@
 </script>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVW2N48C" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -106,7 +113,90 @@
       <p class="stat-source reveal">Sources: USGS Mineral Commodities Summaries, 2026; IEA Rare Earth Elements Analysis Report, 2026. The 33% figure is Barding&rsquo;s own estimate, combining processing losses with unrecovered rare earths in U.S. electronic waste.</p>
 
       <div style="margin-top:60px;">
-        <a class="btn btn-ghost" href="technology.html">See how the platform works <span class="btn-arrow">&rarr;</span></a>
+        <a class="btn btn-ghost" href="technology.html#how-it-works">See how the platform works <span class="btn-arrow">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ V2 MOCKUP: STAT SECTION, RING ALTERNATE ============ -->
+  <!-- For internal team review only, alternate take on the Strategic Challenge stats above. Remove this whole section (and its matching assets/css/styles.css "V2 MOCKUP" block) if not adopted. -->
+  <section class="on-ink section-pad v2-section">
+    <div class="container">
+      <span class="v2-tag">V2 Mockup, not shipped</span>
+      <h2 class="h2-tight">Alternate take on the stats above: one ring, one number.</h2>
+      <p class="v2-note">Same three figures as the Strategic Challenge section above, reshaped as a radial &ldquo;share of global control&rdquo; ring instead of a three-up stat grid. The &gt;87% stays the single dominant visual; the other two move to supporting lines.</p>
+
+      <div class="v2-ring-wrap">
+        <div class="v2-ring-box">
+          <svg viewBox="0 0 200 200">
+            <g class="v2-ring-ticks"></g>
+            <circle cx="100" cy="100" r="86" fill="none" stroke="var(--ink-line)" stroke-width="14"/>
+            <circle id="v2-ring-fg" cx="100" cy="100" r="86" fill="none" stroke="var(--crimson-bright)" stroke-width="14" stroke-linecap="butt" stroke-dasharray="540.35" stroke-dashoffset="540.35"/>
+          </svg>
+          <div class="v2-ring-center">
+            <div class="v2-ring-num">&gt;87%</div>
+            <div class="v2-ring-label">of global rare earth supply under foreign control</div>
+          </div>
+        </div>
+        <div class="v2-ring-side">
+          <div class="v2-ring-side-stat"><span class="v">12 / 17</span><p>rare earth elements already subject to active export controls</p></div>
+          <div class="v2-ring-side-stat"><span class="v">33%</span><p>of U.S.-mined rare earth oxides lost annually to processing and e-waste</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var ringFg = document.getElementById("v2-ring-fg");
+    if(!ringFg) return;
+    var circumference = 540.35, pct = 0.87;
+    var ticksG = document.querySelector(".v2-ring-ticks");
+    for(var i=0;i<20;i++){
+      var a = (i/20) * Math.PI * 2;
+      var x1 = 100 + Math.cos(a)*94, y1 = 100 + Math.sin(a)*94;
+      var x2 = 100 + Math.cos(a)*98, y2 = 100 + Math.sin(a)*98;
+      var line = document.createElementNS("http://www.w3.org/2000/svg","line");
+      line.setAttribute("x1",x1);line.setAttribute("y1",y1);line.setAttribute("x2",x2);line.setAttribute("y2",y2);
+      line.setAttribute("class","v2-ring-tick");
+      ticksG.appendChild(line);
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          ringFg.style.transition = "stroke-dashoffset 1.1s cubic-bezier(.22,.61,.36,1)";
+          ringFg.style.strokeDashoffset = (circumference * (1-pct)).toString();
+          io.disconnect();
+        }
+      });
+    }, {threshold:0.4});
+    io.observe(ringFg);
+  })();
+  </script>
+
+  <!-- ============ V2 MOCKUP: HOMEPAGE TRACTION STRIP ============ -->
+  <!-- For internal team review only, new content not currently on the homepage. Remove this whole section (and its matching assets/css/styles.css "V2 MOCKUP" block) if not adopted. -->
+  <section class="on-paper section-pad v2-section">
+    <div class="container">
+      <span class="v2-tag">V2 Mockup, not shipped</span>
+      <h2 class="h2-tight">New: a compact traction strip, pulled up from the Company page.</h2>
+      <p class="v2-note">Same three traction items already live on the Company page, pulled up here as a thin single-row strip (not boxed cards) so it reads as a credibility signal before a first-time visitor clicks through.</p>
+
+      <div class="v2-traction-strip">
+        <div class="v2-traction-item">
+          <div class="v2-traction-item-head"><span class="v2-traction-name">HopStone Capital</span><span class="v2-traction-year">2025</span></div>
+          <span class="v2-traction-tag">Funding</span>
+          <p>Backed with non-dilutive pre-seed funding.</p>
+        </div>
+        <div class="v2-traction-item">
+          <div class="v2-traction-item-head"><span class="v2-traction-name">Tufts University</span><span class="v2-traction-year">2026</span></div>
+          <span class="v2-traction-tag">Recognition</span>
+          <p>Finalist, Tufts $100K New Ventures Competition.</p>
+        </div>
+        <div class="v2-traction-item">
+          <div class="v2-traction-item-head"><span class="v2-traction-name">Case Western Reserve</span><span class="v2-traction-year">2026</span></div>
+          <span class="v2-traction-tag">Grant</span>
+          <p>Awarded a Big Idea Grant for early-stage ventures.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -121,7 +211,7 @@
       </div>
 
       <div style="margin-top:40px;">
-        <a class="btn btn-ghost" href="technology.html">See the full process <span class="btn-arrow">&rarr;</span></a>
+        <a class="btn btn-ghost" href="technology.html#how-it-works">See the full process <span class="btn-arrow">&rarr;</span></a>
       </div>
     </div>
   </section>
@@ -239,7 +329,7 @@
 <!-- ============ COOKIE NOTICE ============ -->
 <div class="cookie-bar" id="cookie-bar" role="region" aria-label="Cookie notice" inert>
   <div class="container cookie-bar-inner">
-    <p>This site may set cookies, including through third-party services. <a href="privacy.html#s7">Learn more</a>.</p>
+    <p>This site may set cookies, including through third-party services. <a href="privacy.html#s7">Learn more about cookies</a>.</p>
     <button class="btn btn-primary" id="cookie-accept" type="button">Accept</button>
   </div>
 </div>
